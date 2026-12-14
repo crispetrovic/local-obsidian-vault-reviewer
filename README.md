@@ -1,5 +1,4 @@
  # Local Obsidian Vault Reviewer
-    #### Video Demo:  https://youtu.be/2u77vOIIXxs
     #### Description:
     Some folks like using Obsidian to organize their notes and connect those notes via MCP to various services.
     This allows for the centralization of one's knowledge base and notes that can be accessed across different services,
