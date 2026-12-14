@@ -55,4 +55,4 @@
 
    In the event you do not type the correct command, the system will exit and let you know why.
 
-   There are no libarries to install.
+   There are no libraries to install.
